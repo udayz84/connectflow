@@ -18,6 +18,8 @@ from pathlib import Path
 import argparse
 import time
 
+import utils.transport
+import utils.session
 class WhisperTranscriber:
     def __init__(self, model_name="small"):
         """

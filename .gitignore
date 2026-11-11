@@ -35,10 +35,7 @@ venv
 archive.zip
 # Local env files (encrypted .env.production is now tracked)
 # .env.production - now encrypted and tracked with git-crypt
-.env
-.env.local
 .env.development.local
-.env.production
 .env.test.local
 
 # Encryption key (never commit this!)
@@ -50,3 +47,4 @@ livefile.zip
 *.zip
 
 .env.git
+config.bat
